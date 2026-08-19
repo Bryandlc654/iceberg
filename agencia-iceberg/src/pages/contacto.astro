@@ -30,7 +30,7 @@ import Layout from '../layouts/Layout.astro';
 
 				<a href="/proyectos" class="hover:text-[#f39200] transition-colors">Proyectos</a>
 				<a href="/blog" class="hover:text-[#f39200] transition-colors">Blog</a>
-                <a href="/contacto" class="text-[#f39200] transition-colors">Contacto</a>
+				<a href="/contacto" class="text-[#f39200] transition-colors">Contacto</a>
 			</div>
 			<div class="nav-actions">
 				<a href="https://wa.me/593982658250" class="btn-outline hidden xl:inline-flex" target="_blank" rel="noopener noreferrer">
@@ -45,112 +45,96 @@ import Layout from '../layouts/Layout.astro';
 
 	<main class="overflow-hidden bg-[#F7F9FC]">
 		
-		<!-- 1. HERO BRUTALISTA -->
-		<section class="relative min-h-[70vh] pt-40 pb-20 flex flex-col justify-center items-center px-6 lg:px-12 text-center bg-[#201C4E]">
-			<!-- Noise Overlay -->
-			<div class="absolute inset-0 bg-[url('/images/noise.png')] opacity-20 pointer-events-none mix-blend-overlay"></div>
-			
-			<div class="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
-				<div class="inline-flex items-center gap-3 px-6 py-3 border-4 border-white bg-[#f39200] text-[#201C4E] font-black text-sm mb-12 uppercase tracking-[0.2em] shadow-[6px_6px_0px_white] transform -rotate-1 hover:rotate-0 transition-transform">
-					<span class="w-2 h-2 rounded-full bg-white animate-pulse"></span> Sistema en línea
-				</div>
-
-				<h1 class="text-6xl md:text-8xl lg:text-[9rem] font-black text-white leading-[0.85] tracking-tighter mb-8 uppercase">
-					Pasemos a la <br/>
-					<span class="relative inline-block text-[#f39200] drop-shadow-[8px_8px_0px_white]">
-						Acción.
-					</span>
-				</h1>
-
-				<p class="text-xl md:text-2xl text-white/80 font-bold max-w-2xl mx-auto mb-0 leading-tight">
-					No dejes dinero en la mesa. Completa el formulario o escríbenos directamente a WhatsApp y empecemos a escalar tu negocio hoy mismo.
-				</p>
-			</div>
-		</section>
-
-		<!-- 2. CONTACT GRID -->
-		<section class="py-24 px-6 lg:px-12 bg-white relative">
-			<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
+		<!-- 1. HERO ELEGANTE -->
+		<section class="relative w-full max-w-[1440px] mx-auto min-h-[90vh] flex items-center justify-center px-6 lg:px-20 overflow-hidden pt-32 pb-20">
+			<!-- Background Elements -->
+			<div aria-hidden="true" class="absolute inset-0 z-0 pointer-events-none overflow-hidden bg-gradient-to-br from-[#ffffff] to-[#f0f4f8]">
+				<!-- Massive Typography Watermark -->
+				<div class="absolute top-[10%] left-[-2%] text-[240px] font-black text-[#201c4e]/[0.06] select-none tracking-tighter leading-none">contacto</div>
 				
-				<!-- Left: Direct Info -->
-				<div class="lg:col-span-5 space-y-12">
-					<div>
-						<h2 class="text-4xl font-black text-[#201C4E] uppercase tracking-tighter mb-4">Información Directa</h2>
-						<p class="text-[#201C4E]/70 font-bold text-lg mb-8">Ponte en contacto con nuestro equipo estratégico. Respondemos en menos de 24 horas laborables.</p>
-					</div>
+				<!-- Elegant Grid Mesh -->
+				<div class="absolute inset-0 opacity-40" style="background-image: linear-gradient(#cbd5e1 1px, transparent 1px), linear-gradient(90deg, #cbd5e1 1px, transparent 1px); background-size: 40px 40px;"></div>
+			</div>
 
-					<div class="flex items-start gap-6 group">
-						<div class="w-16 h-16 bg-[#201C4E] text-[#f39200] flex items-center justify-center border-2 border-[#201C4E] shadow-[6px_6px_0px_#f39200] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[4px_4px_0px_#f39200] transition-all">
-							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-						</div>
-						<div>
-							<div class="text-sm font-black text-[#f39200] uppercase tracking-widest mb-1">WhatsApp / Teléfono</div>
-							<a href="https://wa.me/593982658250" target="_blank" class="text-2xl font-black text-[#201C4E] hover:text-[#f39200] transition-colors">+593 98 265 8250</a>
-						</div>
-					</div>
+			<div class="relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+				
+				<!-- Left Column: Intro & Info -->
+				<div class="lg:col-span-5">
+					<h1 class="text-5xl lg:text-7xl font-black text-[#201C4E] leading-[1.05] tracking-tight mb-6">
+						Hablemos de <br/>
+						<span class="text-[#f39200]">Resultados.</span>
+					</h1>
+					<p class="text-xl text-[#201C4E]/70 mb-12 max-w-lg leading-relaxed font-medium">
+						Queremos escuchar sobre tu próximo gran reto. Conectemos y exploremos cómo nuestro equipo puede impulsar tus metas hacia el éxito.
+					</p>
 
-					<div class="flex items-start gap-6 group">
-						<div class="w-16 h-16 bg-[#201C4E] text-[#f39200] flex items-center justify-center border-2 border-[#201C4E] shadow-[6px_6px_0px_#f39200] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[4px_4px_0px_#f39200] transition-all">
-							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+					<!-- Contact Details (Elegant Style) -->
+					<div class="space-y-8">
+						<div class="flex items-start gap-4 group">
+							<div class="w-14 h-14 rounded-full bg-white shadow-[0_8px_20px_rgba(32,28,78,0.08)] flex items-center justify-center text-[#f39200] group-hover:bg-[#f39200] group-hover:text-white transition-all duration-300 transform group-hover:scale-110">
+								<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+							</div>
+							<div>
+								<div class="text-sm font-semibold text-[#201C4E]/50 uppercase tracking-widest mb-1">WhatsApp / Teléfono</div>
+								<a href="https://wa.me/593982658250" target="_blank" class="text-2xl font-bold text-[#201C4E] hover:text-[#f39200] transition-colors">+593 98 265 8250</a>
+							</div>
 						</div>
-						<div>
-							<div class="text-sm font-black text-[#f39200] uppercase tracking-widest mb-1">Correo Electrónico</div>
-							<a href="mailto:hola@agenciaiceberg.com" class="text-2xl font-black text-[#201C4E] hover:text-[#f39200] transition-colors">hola@agenciaiceberg.com</a>
-						</div>
-					</div>
 
-					<div class="flex items-start gap-6 group">
-						<div class="w-16 h-16 bg-[#201C4E] text-[#f39200] flex items-center justify-center border-2 border-[#201C4E] shadow-[6px_6px_0px_#f39200] group-hover:translate-x-[2px] group-hover:translate-y-[2px] group-hover:shadow-[4px_4px_0px_#f39200] transition-all">
-							<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+						<div class="flex items-start gap-4 group">
+							<div class="w-14 h-14 rounded-full bg-white shadow-[0_8px_20px_rgba(32,28,78,0.08)] flex items-center justify-center text-[#f39200] group-hover:bg-[#f39200] group-hover:text-white transition-all duration-300 transform group-hover:scale-110">
+								<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+							</div>
+							<div>
+								<div class="text-sm font-semibold text-[#201C4E]/50 uppercase tracking-widest mb-1">Correo Electrónico</div>
+								<a href="mailto:hola@agenciaiceberg.com" class="text-xl font-bold text-[#201C4E] hover:text-[#f39200] transition-colors">hola@agenciaiceberg.com</a>
+							</div>
 						</div>
-						<div>
-							<div class="text-sm font-black text-[#f39200] uppercase tracking-widest mb-1">Ubicación</div>
-							<p class="text-xl font-bold text-[#201C4E]">Torre Empresarial, Piso 4<br/>Guayaquil, Ecuador</p>
-						</div>
-					</div>
 
-					<!-- Social -->
-					<div class="pt-8 border-t-4 border-[#201C4E]/10 flex gap-4">
-						<a href="#" class="w-14 h-14 bg-white border-4 border-[#201C4E] text-[#201C4E] flex items-center justify-center hover:bg-[#f39200] hover:text-white transition-colors shadow-[4px_4px_0px_#201C4E]">
-							<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-						</a>
-						<a href="#" class="w-14 h-14 bg-white border-4 border-[#201C4E] text-[#201C4E] flex items-center justify-center hover:bg-[#f39200] hover:text-white transition-colors shadow-[4px_4px_0px_#201C4E]">
-							<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
-						</a>
+						<div class="flex items-start gap-4 group">
+							<div class="w-14 h-14 rounded-full bg-white shadow-[0_8px_20px_rgba(32,28,78,0.08)] flex items-center justify-center text-[#f39200] group-hover:bg-[#f39200] group-hover:text-white transition-all duration-300 transform group-hover:scale-110">
+								<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+							</div>
+							<div>
+								<div class="text-sm font-semibold text-[#201C4E]/50 uppercase tracking-widest mb-1">Ubicación</div>
+								<p class="text-lg font-bold text-[#201C4E]">Torre Empresarial, Piso 4<br/>Guayaquil, Ecuador</p>
+							</div>
+						</div>
 					</div>
 				</div>
 
-				<!-- Right: Contact Form -->
-				<div class="lg:col-span-7">
-					<div class="bg-[#F7F9FC] border-8 border-[#201C4E] p-10 lg:p-14 shadow-[16px_16px_0px_#f39200] relative">
-						
-						<!-- Decorative corner -->
-						<div class="absolute -top-6 -right-6 bg-white border-4 border-[#201C4E] px-4 py-2 text-[#201C4E] font-black uppercase text-sm transform rotate-12 shadow-[4px_4px_0px_#201C4E]">
-							Rápido y Fácil
-						</div>
+				<!-- Right Column: Glassmorphism Form -->
+				<div class="lg:col-span-7 relative z-20">
+					<!-- Floating decoration elements -->
+					<div class="absolute -top-12 -right-12 w-32 h-32 bg-[#f39200]/20 rounded-full blur-2xl pointer-events-none"></div>
+					<div class="absolute -bottom-12 -left-12 w-40 h-40 bg-[#c026d3]/20 rounded-full blur-3xl pointer-events-none"></div>
 
-						<h3 class="text-3xl font-black text-[#201C4E] mb-8 uppercase tracking-tight">Cuéntanos sobre tu negocio</h3>
+					<div class="bg-white/80 backdrop-blur-xl border border-white/50 rounded-3xl p-10 lg:p-12 shadow-[0_20px_60px_-15px_rgba(32,28,78,0.15)] relative overflow-hidden">
+						<!-- subtle shine effect -->
+						<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#f39200] to-[#c026d3] opacity-50"></div>
+						
+						<h3 class="text-2xl font-black text-[#201C4E] mb-2 tracking-tight">Escríbenos</h3>
+						<p class="text-[#201C4E]/60 font-medium mb-8">Completa el formulario y un asesor se comunicará contigo.</p>
 						
 						<form class="space-y-6">
 							<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 								<div class="space-y-2">
-									<label class="font-black text-[#201C4E] uppercase text-sm tracking-wider">Nombre Completo</label>
-									<input type="text" placeholder="John Doe" class="w-full bg-white border-4 border-[#201C4E] p-4 text-[#201C4E] font-bold focus:outline-none focus:border-[#f39200] transition-colors placeholder-[#201C4E]/30" />
+									<label class="font-bold text-[#201C4E]/80 text-sm">Nombre Completo</label>
+									<input type="text" placeholder="Tu nombre" class="w-full bg-[#F7F9FC] border border-gray-200 rounded-xl p-4 text-[#201C4E] focus:outline-none focus:ring-2 focus:ring-[#f39200]/50 focus:border-[#f39200] transition-all" />
 								</div>
 								<div class="space-y-2">
-									<label class="font-black text-[#201C4E] uppercase text-sm tracking-wider">Teléfono / WhatsApp</label>
-									<input type="text" placeholder="+593 99 999 9999" class="w-full bg-white border-4 border-[#201C4E] p-4 text-[#201C4E] font-bold focus:outline-none focus:border-[#f39200] transition-colors placeholder-[#201C4E]/30" />
+									<label class="font-bold text-[#201C4E]/80 text-sm">Teléfono / WhatsApp</label>
+									<input type="text" placeholder="+593 99 999 9999" class="w-full bg-[#F7F9FC] border border-gray-200 rounded-xl p-4 text-[#201C4E] focus:outline-none focus:ring-2 focus:ring-[#f39200]/50 focus:border-[#f39200] transition-all" />
 								</div>
 							</div>
 
 							<div class="space-y-2">
-								<label class="font-black text-[#201C4E] uppercase text-sm tracking-wider">Correo Electrónico</label>
-								<input type="email" placeholder="john@tuempresa.com" class="w-full bg-white border-4 border-[#201C4E] p-4 text-[#201C4E] font-bold focus:outline-none focus:border-[#f39200] transition-colors placeholder-[#201C4E]/30" />
+								<label class="font-bold text-[#201C4E]/80 text-sm">Correo Electrónico</label>
+								<input type="email" placeholder="hola@tuempresa.com" class="w-full bg-[#F7F9FC] border border-gray-200 rounded-xl p-4 text-[#201C4E] focus:outline-none focus:ring-2 focus:ring-[#f39200]/50 focus:border-[#f39200] transition-all" />
 							</div>
 
 							<div class="space-y-2">
-								<label class="font-black text-[#201C4E] uppercase text-sm tracking-wider">¿En qué podemos ayudarte?</label>
-								<select class="w-full bg-white border-4 border-[#201C4E] p-4 text-[#201C4E] font-bold focus:outline-none focus:border-[#f39200] transition-colors appearance-none cursor-pointer">
+								<label class="font-bold text-[#201C4E]/80 text-sm">¿En qué podemos ayudarte?</label>
+								<select class="w-full bg-[#F7F9FC] border border-gray-200 rounded-xl p-4 text-[#201C4E] focus:outline-none focus:ring-2 focus:ring-[#f39200]/50 focus:border-[#f39200] transition-all appearance-none cursor-pointer">
 									<option>Diseño Web / E-Commerce</option>
 									<option>Marketing Audiovisual</option>
 									<option>Estrategia y Embudos</option>
@@ -159,11 +143,11 @@ import Layout from '../layouts/Layout.astro';
 							</div>
 
 							<div class="space-y-2">
-								<label class="font-black text-[#201C4E] uppercase text-sm tracking-wider">Mensaje (Opcional)</label>
-								<textarea rows="4" placeholder="Detalles de lo que quieres lograr..." class="w-full bg-white border-4 border-[#201C4E] p-4 text-[#201C4E] font-bold focus:outline-none focus:border-[#f39200] transition-colors resize-none placeholder-[#201C4E]/30"></textarea>
+								<label class="font-bold text-[#201C4E]/80 text-sm">Mensaje (Opcional)</label>
+								<textarea rows="4" placeholder="Detalles de lo que quieres lograr..." class="w-full bg-[#F7F9FC] border border-gray-200 rounded-xl p-4 text-[#201C4E] focus:outline-none focus:ring-2 focus:ring-[#f39200]/50 focus:border-[#f39200] transition-all resize-none"></textarea>
 							</div>
 
-							<button type="button" class="w-full bg-[#201C4E] text-white font-black text-2xl uppercase tracking-widest p-6 border-4 border-[#201C4E] hover:bg-[#f39200] hover:text-[#201C4E] hover:border-[#201C4E] hover:-translate-y-2 transition-all shadow-[8px_8px_0px_#201C4E] hover:shadow-[12px_12px_0px_#201C4E] mt-4">
+							<button type="button" class="w-full bg-[#f39200] text-white font-bold text-lg rounded-full py-4 px-8 hover:bg-[#e58100] hover:shadow-[0_8px_25px_rgba(243,146,0,0.3)] transition-all duration-300 transform hover:-translate-y-1 mt-4">
 								Enviar Mensaje
 							</button>
 						</form>
@@ -245,12 +229,14 @@ import Layout from '../layouts/Layout.astro';
 		z-index: 100;
 		transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 		padding: 1.5rem 0;
+		background: transparent;
 	}
 	
 	.navbar.scrolled {
-		background: rgba(255, 255, 255, 1);
+		background: rgba(255, 255, 255, 0.95);
+		backdrop-filter: blur(10px);
 		padding: 1rem 0;
-		border-bottom: 4px solid #201C4E;
+		border-bottom: 1px solid rgba(0,0,0,0.05);
 	}
 
 	.nav-container {
@@ -278,18 +264,18 @@ import Layout from '../layouts/Layout.astro';
 
 	.btn-primary {
 		background-color: var(--primary);
-		color: #201C4E;
+		color: white;
 		padding: 0.75rem 2rem;
-		border: 2px solid #201C4E;
-		font-weight: 900;
-		text-transform: uppercase;
-		transition: all 0.2s ease;
-		box-shadow: 4px 4px 0px #201C4E;
+		border-radius: 100px;
+		font-weight: 700;
+		transition: all 0.3s ease;
+		box-shadow: 0 4px 14px rgba(243, 146, 0, 0.25);
 	}
 
 	.btn-primary:hover {
-		transform: translate(2px, 2px);
-		box-shadow: 2px 2px 0px #201C4E;
+		background-color: var(--primary-hover);
+		transform: translateY(-2px);
+		box-shadow: 0 6px 20px rgba(243, 146, 0, 0.3);
 	}
 
 	.btn-outline {
@@ -309,6 +295,7 @@ import Layout from '../layouts/Layout.astro';
 		if (window.scrollY > 50) {
 			navbar.classList.add('scrolled');
 		} else {
+			navbar.classList.remove('scrolled');
 		}
 	});
 </script>
