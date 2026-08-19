@@ -91,7 +91,7 @@ import Layout from '../layouts/Layout.astro';
 		<div class="hidden lg:flex w-[45%] relative z-10 h-[800px] items-end justify-center">
 		<!-- Main Character Image -->
 		<div class="absolute inset-x-0 bottom-0 w-full h-full pointer-events-none z-20 flex justify-end items-end">
-			<img alt="SEO Expert" class="w-auto h-[95%] max-w-none object-contain object-bottom transform translate-x-12" src="/images/home.png"/>
+			<img alt="SEO Expert" class="w-auto h-[95%] max-w-none object-contain object-bottom transform translate-x-12" src="/images/home.png" fetchpriority="high" loading="eager" decoding="sync"/>
 		</div>
 		<!-- Floating Heart Icon -->
 		<div class="absolute top-[30%] left-[10%] bg-[#ff4d4f] p-3 rounded-xl shadow-lg transform -rotate-12 animate-pulse">
@@ -182,7 +182,7 @@ import Layout from '../layouts/Layout.astro';
 				<!-- Left Column -->
 				<div class="about-visual">
 					<div class="about-image-wrapper">
-						<video id="about-video" src="/videos/iceberg.mp4" autoplay loop muted playsinline style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;"></video>
+						<video id="about-video" src="/videos/iceberg.mp4" loop muted playsinline preload="none" poster="/images/home.png" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;"></video>
 						<div class="about-image-overlay"></div>
 						<button id="about-mute-btn" class="about-icon" aria-label="Toggle Mute">
 							<!-- Muted Icon -->
@@ -903,6 +903,25 @@ import Layout from '../layouts/Layout.astro';
 			</div>
 		</div>
 	</footer>
+
+<script is:inline>
+	document.addEventListener("DOMContentLoaded", function() {
+		const video = document.getElementById("about-video");
+		if (video) {
+			const observer = new IntersectionObserver((entries) => {
+				entries.forEach(entry => {
+					if (entry.isIntersecting) {
+						video.play().catch(e => console.log("Video autoplay prevented:", e));
+					} else {
+						video.pause();
+					}
+				});
+			}, { threshold: 0.1 });
+			observer.observe(video);
+		}
+	});
+</script>
+
 </Layout>
 
 <style>
