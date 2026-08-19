@@ -8,6 +8,26 @@ import Layout from '../layouts/Layout.astro';
 			<div class="logo">
 				<img src="/images/LOGO.png" alt="Agencia Iceberg Logo" class="brand-logo-img" />
 			</div>
+			<!-- Desktop Menu -->
+			<div class="hidden lg:flex items-center gap-8 font-bold text-[#201C4E]">
+				<a href="/" class="text-[#f39200] transition-colors">Inicio</a>
+				<a href="/nosotros" class="hover:text-[#f39200] transition-colors">Nosotros</a>
+								<!-- Servicios Dropdown -->
+				<div class="relative group">
+					<a href="/#servicios" class="hover:text-[#f39200] transition-colors flex items-center gap-1 py-4">
+						Servicios
+						<svg class="w-4 h-4 transform group-hover:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+					</a>
+					<div class="absolute top-12 left-0 w-56 bg-white rounded-2xl shadow-[0_20px_40px_-15px_rgba(32,28,78,0.1)] border border-[#201C4E]/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0 flex flex-col py-2 z-50">
+						<a href="/servicios/diseno-web" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Diseño Web & E-Commerce</a>
+						<a href="/servicios/marketing-audiovisual" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Marketing Audiovisual</a>
+						<a href="/#servicios" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Estrategia Digital</a>
+					</div>
+				</div>
+				<a href="/proyectos" class="hover:text-[#f39200] transition-colors">Proyectos</a>
+				<a href="/blog" class="hover:text-[#f39200] transition-colors">Blog</a>
+			</div>
+			
 			<div class="nav-actions">
 				<a href="https://wa.me/593982658250" class="btn-outline" target="_blank" rel="noopener noreferrer">
 					+593 98 265 8250
@@ -661,7 +681,7 @@ import Layout from '../layouts/Layout.astro';
 					Nuestro portafolio muestra una amplia gama de proyectos, desde <strong class="text-[#201C4E] font-bold">campañas de rendimiento extremo</strong>, hasta ecosistemas de software complejos.
 				  </p>
 		<!-- Action Button -->
-		<a class="inline-flex items-center bg-[#f39200] text-white rounded-full pl-2 pr-6 py-2 hover:bg-[#e58100] transition-colors group shadow-lg shadow-[#f39200]/20" href="#">
+		<a class="inline-flex items-center bg-[#f39200] text-white rounded-full pl-2 pr-6 py-2 hover:bg-[#e58100] transition-colors group shadow-lg shadow-[#f39200]/20" href="/proyectos">
 		<span class="w-10 h-10 bg-white rounded-full flex items-center justify-center mr-4">
 		<svg class="w-5 h-5 text-[#f39200]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
 		<path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
@@ -674,106 +694,132 @@ import Layout from '../layouts/Layout.astro';
 		<!-- Right Featured Card Area (Scrollable Stacking Cards) -->
 		<div class="flex-1 w-full max-w-xl relative mt-12 lg:mt-0 flex flex-col gap-[40vh] pb-[10vh]">
 			
-			<!-- Main Project Card 1 -->
+			<!-- Main Project Card 1: Kiwilimón -->
 			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-10 sticky top-32">
-				<!-- Image Container -->
 				<div class="relative h-80 w-full overflow-hidden group">
-					<img alt="Proyecto destacado 1" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80"/>
-					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
-					<!-- Top Tags -->
+					<img alt="Kiwilimón Helados" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/kiwi.png"/>
+					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
 					<div class="absolute top-6 left-6 flex gap-2">
 						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
-							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">B2B Software</span>
+							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">Diseño Web</span>
 						</div>
 					</div>
 				</div>
-				<!-- Card Content -->
 				<div class="p-8 relative bg-white">
-					<!-- Floating Stats Badge -->
+					<div class="absolute -top-12 right-8 bg-white rounded-2xl shadow-xl border border-[#201C4E]/5 p-4 flex items-center gap-4">
+						<div class="w-12 h-12 rounded-full bg-[#fef4e5] flex items-center justify-center">
+							<svg class="w-6 h-6 text-[#f39200]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+						</div>
+						<div>
+							<div class="text-2xl font-black text-[#201C4E]">2013</div>
+							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Fundación</div>
+						</div>
+					</div>
+					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">Kiwilimón</h3>
+					<p class="text-[#201C4E]/70 text-sm mb-8 font-medium max-w-md line-clamp-3">En el año 2012, en una pequeña calle transversal de la Avenida Quito, se inicia la adecuación del garaje de la familia Luna Roa, para ser transformado en un local dedicado a la venta de helado de yogurt y bebidas frías. El presupuesto era muy limitado, el producto delicioso y las ganas de emprender e innovar inmensas.</p>
+					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="https://kiwilimonhelado.com/" target="_blank" rel="noopener noreferrer">
+						Visitar Proyecto
+						<svg class="w-5 h-5 ml-2 transform transition-transform group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+					</a>
+				</div>
+			</div>
+
+			<!-- Main Project Card 2: Todo en Pesca -->
+			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-20 sticky top-36 shadow-2xl mt-8">
+				<div class="relative h-80 w-full overflow-hidden group">
+					<img alt="Todo en Pesca" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/todoenpesca.png"/>
+					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
+					<div class="absolute top-6 left-6 flex gap-2">
+						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
+							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">Deportes</span>
+						</div>
+					</div>
+				</div>
+				<div class="p-8 relative bg-white">
 					<div class="absolute -top-12 right-8 bg-white rounded-2xl shadow-xl border border-[#201C4E]/5 p-4 flex items-center gap-4">
 						<div class="w-12 h-12 rounded-full bg-[#ecfdf5] flex items-center justify-center">
-							<svg class="w-6 h-6 text-[#10b981]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+							<svg class="w-6 h-6 text-[#10b981]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
 						</div>
 						<div>
-							<div class="text-2xl font-black text-[#201C4E]">+140%</div>
-							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Tráfico Web</div>
+							<div class="text-2xl font-black text-[#201C4E]">#1</div>
+							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Tienda</div>
 						</div>
 					</div>
-					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">FinVista Consulting</h3>
-					<p class="text-[#201C4E]/70 text-base mb-8 font-medium max-w-md">Estrategia integral de posicionamiento, embudos automatizados y rediseño de plataforma corporativa.</p>
-					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="#">
-						Ver Caso de Estudio
+					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">Todo en Pesca</h3>
+					<p class="text-[#201C4E]/70 text-sm mb-8 font-medium max-w-md line-clamp-3">La tienda de pesca más completa del Ecuador. Pasión por el deporte, compromiso con la naturaleza.</p>
+					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="https://kiwilimonhelado.com/" target="_blank" rel="noopener noreferrer">
+						Visitar Proyecto
 						<svg class="w-5 h-5 ml-2 transform transition-transform group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
 					</a>
 				</div>
 			</div>
 
-			<!-- Main Project Card 2 -->
-			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-20 sticky top-36 shadow-2xl">
-				<!-- Image Container -->
+			<!-- Main Project Card 3: Casagro -->
+			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-30 sticky top-40 shadow-2xl mt-8">
 				<div class="relative h-80 w-full overflow-hidden group">
-					<img alt="Proyecto destacado 2" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"/>
+					<img alt="Casagro" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/casagro.png"/>
 					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
 					<div class="absolute top-6 left-6 flex gap-2">
 						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
-							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">E-Commerce</span>
+							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">Agrícola</span>
 						</div>
 					</div>
 				</div>
-				<!-- Card Content -->
 				<div class="p-8 relative bg-white">
-					<!-- Floating Stats Badge -->
-					<div class="absolute -top-12 right-8 bg-white rounded-2xl shadow-xl border border-[#201C4E]/5 p-4 flex items-center gap-4">
-						<div class="w-12 h-12 rounded-full bg-[#eff6ff] flex items-center justify-center">
-							<svg class="w-6 h-6 text-[#3b82f6]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-						</div>
-						<div>
-							<div class="text-2xl font-black text-[#201C4E]">3.5x</div>
-							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Aumento ROI</div>
-						</div>
-					</div>
-					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">Aura Retail</h3>
-					<p class="text-[#201C4E]/70 text-base mb-8 font-medium max-w-md">Lanzamiento de tienda online y campañas de performance en Meta y Google Ads.</p>
-					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="#">
-						Ver Caso de Estudio
-						<svg class="w-5 h-5 ml-2 transform transition-transform group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
-					</a>
-				</div>
-			</div>
-
-			<!-- Main Project Card 3 -->
-			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-30 sticky top-40 shadow-2xl">
-				<!-- Image Container -->
-				<div class="relative h-80 w-full overflow-hidden group">
-					<img alt="Proyecto destacado 3" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"/>
-					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
-					<div class="absolute top-6 left-6 flex gap-2">
-						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
-							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">SaaS App</span>
-						</div>
-					</div>
-				</div>
-				<!-- Card Content -->
-				<div class="p-8 relative bg-white">
-					<!-- Floating Stats Badge -->
 					<div class="absolute -top-12 right-8 bg-white rounded-2xl shadow-xl border border-[#201C4E]/5 p-4 flex items-center gap-4">
 						<div class="w-12 h-12 rounded-full bg-[#fef3c7] flex items-center justify-center">
 							<svg class="w-6 h-6 text-[#d97706]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
 						</div>
 						<div>
-							<div class="text-2xl font-black text-[#201C4E]">12k</div>
-							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Nuevos Leads</div>
+							<div class="text-2xl font-black text-[#201C4E]">24/7</div>
+							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Soporte Agro</div>
 						</div>
 					</div>
-					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">CollabSpace</h3>
-					<p class="text-[#201C4E]/70 text-base mb-8 font-medium max-w-md">Desarrollo de aplicación web y estrategia de captación de leads a gran escala.</p>
-					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="#">
-						Ver Caso de Estudio
+					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">Casagro</h3>
+					<p class="text-[#201C4E]/70 text-sm mb-8 font-medium max-w-md line-clamp-3">Casagroec es tu aliado estratégico en el campo. Nos especializamos en la venta de fertilizantes, insumos agrícolas y soluciones personalizadas para maximizar el rendimiento de tus cultivos.</p>
+					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="https://casagro.com.ec/" target="_blank" rel="noopener noreferrer">
+						Visitar Proyecto
 						<svg class="w-5 h-5 ml-2 transform transition-transform group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
 					</a>
 				</div>
 			</div>
 
+			<!-- Main Project Card 4: Kiwilimon Video -->
+			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-40 sticky top-44 shadow-2xl mt-8">
+				<div class="relative h-80 w-full overflow-hidden group">
+					<video src="/projects/mkt/kiwi.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"></video>
+					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
+					<div class="absolute top-6 left-6 flex gap-2">
+						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
+							<span class="text-xs font-black tracking-wide text-[#201C4E] uppercase">Redes Sociales</span>
+						</div>
+					</div>
+				</div>
+				<div class="p-8 relative bg-white">
+					<div class="absolute -top-12 right-8 bg-white rounded-2xl shadow-xl border border-[#201C4E]/5 p-4 flex items-center gap-4">
+						<div class="w-12 h-12 rounded-full bg-[#fef2f2] flex items-center justify-center">
+							<svg class="w-6 h-6 text-[#ef4444]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+						</div>
+						<div>
+							<div class="text-2xl font-black text-[#201C4E]">Viral</div>
+							<div class="text-xs font-bold text-[#201C4E]/50 uppercase tracking-wider">Contenido</div>
+						</div>
+					</div>
+					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">Kiwilimón: Contenido</h3>
+					<p class="text-[#201C4E]/70 text-sm mb-8 font-medium max-w-md line-clamp-3">Grabación y producción de contenido audiovisual vertical para redes sociales, destacando la experiencia y el producto de Kiwilimón para aumentar la interacción y el alcance.</p>
+					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="/proyectos/kiwilimon-contenido">
+						Ver Proyecto
+						<svg class="w-5 h-5 ml-2 transform transition-transform group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+					</a>
+				</div>
+			</div>
+
+			<div class="mt-16 text-center z-10 relative">
+				<a href="/proyectos" class="inline-flex items-center px-10 py-4 bg-[#f39200] text-white rounded-full font-bold text-lg hover:bg-[#e58100] transition-transform hover:-translate-y-1 shadow-xl shadow-[#f39200]/20">
+					Ver más proyectos
+					<svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+				</a>
+			</div>
 		</div>
 		</div>
 		</div>
@@ -821,7 +867,7 @@ import Layout from '../layouts/Layout.astro';
 					<h4 class="text-[#201C4E] font-black text-xl mb-6">Agencia</h4>
 					<ul class="space-y-4">
 						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Sobre Nosotros</a></li>
-						<li><a href="#proyectos" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Proyectos</a></li>
+						<li><a href="/proyectos" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Proyectos</a></li>
 						<li><a href="#servicios" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Metodología</a></li>
 						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Contacto</a></li>
 					</ul>
@@ -2081,4 +2127,3 @@ import Layout from '../layouts/Layout.astro';
 		}
 	});
 </script>
-</Layout>

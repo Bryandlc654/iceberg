@@ -1,0 +1,342 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Marketing Audiovisual | Agencia Iceberg">
+	<nav class="navbar scrolled">
+		<div class="container nav-container">
+			<div class="logo">
+				<a href="/">
+					<img src="/images/LOGO.png" alt="Agencia Iceberg Logo" class="brand-logo-img" />
+				</a>
+			</div>
+			<!-- Desktop Menu -->
+			<div class="hidden lg:flex items-center gap-8 font-bold text-[#201C4E]">
+				<a href="/" class="hover:text-[#f39200] transition-colors">Inicio</a>
+				<a href="/nosotros" class="hover:text-[#f39200] transition-colors">Nosotros</a>
+				
+				<!-- Servicios Dropdown -->
+				<div class="relative group">
+					<a href="/#servicios" class="text-[#f39200] transition-colors flex items-center gap-1 py-4">
+						Servicios
+						<svg class="w-4 h-4 transform group-hover:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+					</a>
+					<div class="absolute top-12 left-0 w-56 bg-white rounded-2xl shadow-[0_20px_40px_-15px_rgba(32,28,78,0.1)] border border-[#201C4E]/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0 flex flex-col py-2 z-50">
+						<a href="/servicios/diseno-web" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Diseño Web & E-Commerce</a>
+						<a href="/servicios/marketing-audiovisual" class="px-6 py-2.5 bg-[#f39200]/5 text-[#f39200] transition-colors text-sm font-bold">Marketing Audiovisual</a>
+						<a href="/#servicios" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Estrategia Digital</a>
+					</div>
+				</div>
+
+				<a href="/proyectos" class="hover:text-[#f39200] transition-colors">Proyectos</a>
+				<a href="/blog" class="hover:text-[#f39200] transition-colors">Blog</a>
+			</div>
+			<div class="nav-actions">
+				<a href="https://wa.me/593982658250" class="btn-outline hidden xl:inline-flex" target="_blank" rel="noopener noreferrer">
+					+593 98 265 8250
+				</a>
+				<a href="https://wa.me/593982658250" class="btn-primary" target="_blank">
+					Empezar
+				</a>
+			</div>
+		</div>
+	</nav>
+
+	<main class="overflow-hidden bg-[#F7F9FC]">
+		
+		<!-- 1. HERO BRUTALISTA -->
+		<section class="relative min-h-[95vh] pt-32 pb-20 flex flex-col justify-center items-center px-6 lg:px-12 text-center overflow-hidden">
+			<!-- Video Background with overlay -->
+			<div class="absolute inset-0 w-full h-full z-0 overflow-hidden">
+				<video src="/projects/mkt/ambiente.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover scale-105 filter grayscale opacity-20"></video>
+				<div class="absolute inset-0 bg-gradient-to-b from-[#F7F9FC]/90 to-[#F7F9FC]"></div>
+			</div>
+
+			<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-[100vw] overflow-hidden pointer-events-none z-0 opacity-10">
+				<h1 class="text-[25vw] font-black tracking-tighter leading-none whitespace-nowrap text-[#201C4E]">ATENCIÓN</h1>
+			</div>
+
+			<div class="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
+				<div class="inline-flex items-center gap-3 px-6 py-3 border-2 border-[#201C4E] bg-[#f39200] text-[#201C4E] font-black text-sm mb-12 uppercase tracking-[0.2em] transform rotate-2 hover:rotate-0 transition-transform shadow-[4px_4px_0px_#201C4E]">
+					<span class="w-2 h-2 rounded-full bg-[#201C4E] animate-pulse"></span> Máximo Impacto Visual
+				</div>
+
+				<h1 class="text-6xl md:text-8xl lg:text-9xl font-black text-[#201C4E] leading-[0.85] tracking-tighter mb-12 uppercase">
+					Nadie <br/>
+					<span class="relative inline-block text-[#f39200]">
+						te mira
+						<svg class="absolute -bottom-4 left-0 w-full h-8 text-[#201C4E]" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 10 Q 50 20 100 10" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+					</span>
+					<br/>si eres aburrido.
+				</h1>
+
+				<p class="text-xl md:text-3xl text-[#201C4E]/80 font-bold max-w-3xl mb-16 leading-tight">
+					El contenido genérico ya no sirve. Creamos <span class="bg-[#201C4E] text-white px-2 py-1">piezas audiovisuales virales</span> diseñadas para capturar atención, retener a tu audiencia y reventar tu embudo de ventas.
+				</p>
+
+				<div class="flex flex-col sm:flex-row gap-6 w-full sm:w-auto">
+					<a href="https://wa.me/593982658250" target="_blank" class="px-10 py-5 bg-[#f39200] text-[#201C4E] font-black text-xl uppercase tracking-wider border-4 border-[#201C4E] hover:bg-[#201C4E] hover:text-[#f39200] transition-colors text-center shadow-[8px_8px_0px_#201C4E] hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-[4px_4px_0px_#201C4E]">
+						Agendar Asesoría
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- TICKER TAPE -->
+		<div class="w-full bg-[#201C4E] border-y-4 border-[#f39200] overflow-hidden py-4 transform rotate-1 relative z-20">
+			<div class="whitespace-nowrap animate-ticker flex items-center gap-8">
+				<span class="text-2xl font-black text-white uppercase tracking-widest">🎥 REELS VIRALES 🎥 PRODUCCIÓN COMERCIAL 🎥 STORYTELLING 🎥 DRONE 🎥 EDICIÓN DINÁMICA 🎥 CONTENIDO UGC 🎥</span>
+				<span class="text-2xl font-black text-white uppercase tracking-widest">🎥 REELS VIRALES 🎥 PRODUCCIÓN COMERCIAL 🎥 STORYTELLING 🎥 DRONE 🎥 EDICIÓN DINÁMICA 🎥 CONTENIDO UGC 🎥</span>
+			</div>
+		</div>
+
+		<!-- 2. AGITACIÓN DEL PROBLEMA -->
+		<section class="py-32 px-6 lg:px-12 bg-white relative overflow-hidden">
+			<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+				<div class="relative w-full h-[600px] z-10 order-2 lg:order-1">
+					<div class="absolute inset-0 bg-[#201C4E] transform -rotate-3 border-4 border-[#f39200]"></div>
+					<!-- Using a video instead of image -->
+					<video src="/projects/mkt/clident1.mp4" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover transform rotate-3 border-4 border-[#201C4E] shadow-2xl transition-transform hover:rotate-0 duration-500"></video>
+					
+					<!-- Floating Stats Badge -->
+					<div class="absolute -left-8 top-20 bg-[#f39200] p-6 shadow-[8px_8px_0px_#201C4E] border-4 border-[#201C4E] transform -rotate-12 z-20">
+						<div class="text-6xl font-black text-[#201C4E]">+82%</div>
+						<div class="text-sm font-black text-[#201C4E] uppercase tracking-widest mt-1">Retención</div>
+					</div>
+				</div>
+
+				<div class="relative order-1 lg:order-2">
+					<h2 class="text-5xl md:text-7xl font-black text-[#201C4E] leading-none tracking-tighter mb-8 uppercase">
+						Postear por<br/>postear es<br/><span class="text-white bg-[#f39200] px-2">quemar plata.</span>
+					</h2>
+					<p class="text-xl text-[#201C4E]/70 font-bold mb-10 leading-relaxed">
+						El algoritmo no perdona. Si tus videos no atrapan en los primeros 3 segundos, eres desplazado (scroll). Necesitas ritmo, ganchos visuales y una historia.
+					</p>
+					
+					<div class="space-y-6">
+						<div class="flex items-start gap-4 p-6 border-4 border-[#201C4E] bg-white shadow-[6px_6px_0px_#201C4E]">
+							<div class="text-3xl">🥱</div>
+							<div>
+								<h4 class="font-black text-xl text-[#201C4E] mb-1 uppercase">El formato estático murió</h4>
+								<p class="text-sm font-bold text-[#201C4E]/80">El video genera 1200% más conversiones que texto e imágenes combinados.</p>
+							</div>
+						</div>
+						<div class="flex items-start gap-4 p-6 border-4 border-[#201C4E] bg-[#f39200] shadow-[6px_6px_0px_#201C4E]">
+							<div class="text-3xl">⏱️</div>
+							<div>
+								<h4 class="font-black text-xl text-[#201C4E] mb-1 uppercase">Regla de los 3 Segundos</h4>
+								<p class="text-sm font-bold text-[#201C4E]/80">Si no los enganchas rápido, los perdiste para siempre.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 3. LA SOLUCIÓN: METODOLOGÍA -->
+		<section class="py-32 bg-[#f39200] text-[#201C4E] overflow-hidden relative border-y-8 border-[#201C4E]">
+			<!-- Background Huge Text -->
+			<div class="absolute top-10 -right-10 text-[15rem] font-black text-[#201C4E]/5 leading-none whitespace-nowrap pointer-events-none">
+				ACCIÓN
+			</div>
+
+			<div class="container mx-auto px-6 lg:px-12 relative z-10">
+				<div class="max-w-3xl mb-24">
+					<h2 class="text-6xl md:text-8xl font-black text-[#201C4E] uppercase tracking-tighter leading-none mb-6">
+						Producción<br/><span class="text-white drop-shadow-[4px_4px_0px_#201C4E]">Sin Filtros.</span>
+					</h2>
+					<p class="text-2xl font-bold text-[#201C4E]/80">
+						Desde la idea loca en un papel hasta el render final 4K que revienta tu TikTok e Instagram. 
+					</p>
+				</div>
+
+				<!-- Staggered Brutalist Grid -->
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+					<!-- Step 1 -->
+					<div class="bg-white p-10 border-4 border-[#201C4E] transform hover:-translate-y-4 transition-transform duration-300 shadow-[8px_8px_0px_#201C4E]">
+						<div class="text-8xl font-black text-[#f39200]/30 absolute top-4 right-4 leading-none">01</div>
+						<h3 class="text-3xl font-black text-[#201C4E] mb-4 relative z-10 uppercase">Guión & Gancho</h3>
+						<p class="text-[#201C4E]/80 font-bold relative z-10 text-lg">Investigamos a tu audiencia para crear ganchos (hooks) imposibles de ignorar. Si el guión no vende, no se graba.</p>
+					</div>
+					<!-- Step 2 -->
+					<div class="bg-[#201C4E] p-10 border-4 border-[#201C4E] transform md:translate-y-12 hover:-translate-y-4 transition-transform duration-300 shadow-[8px_8px_0px_#ffffff]">
+						<div class="text-8xl font-black text-white/10 absolute top-4 right-4 leading-none">02</div>
+						<h3 class="text-3xl font-black text-white mb-4 relative z-10 uppercase">Rodaje</h3>
+						<p class="text-white/80 font-bold relative z-10 text-lg">Cámaras de cine, iluminación profesional, drones y dirección de arte. Hacemos que tu marca se vea premium y costosa.</p>
+					</div>
+					<!-- Step 3 -->
+					<div class="bg-[#F7F9FC] p-10 border-4 border-[#201C4E] transform lg:translate-y-24 hover:-translate-y-4 transition-transform duration-300 shadow-[8px_8px_0px_#201C4E]">
+						<div class="text-8xl font-black text-[#f39200]/30 absolute top-4 right-4 leading-none">03</div>
+						<h3 class="text-3xl font-black text-[#201C4E] mb-4 relative z-10 uppercase">Edición Viral</h3>
+						<p class="text-[#201C4E]/80 font-bold relative z-10 text-lg">Cortes rápidos, subtítulos dinámicos, sound design inmersivo y corrección de color. Diseñado específicamente para el algoritmo.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 4. PRUEBA SOCIAL / PORTAFOLIO -->
+		<section class="py-32 bg-[#201C4E] relative">
+			<div class="container mx-auto px-6 lg:px-12">
+				<div class="flex flex-col md:flex-row justify-between items-end mb-16">
+					<h2 class="text-6xl md:text-8xl font-black text-[#f39200] uppercase tracking-tighter leading-none">
+						Videos que<br/>
+						<span class="text-white">Rompen.</span>
+					</h2>
+					<a href="/proyectos" class="mt-8 md:mt-0 px-8 py-4 bg-[#f39200] text-[#201C4E] font-black uppercase text-lg border-4 border-[#f39200] hover:bg-white transition-all inline-block shadow-[8px_8px_0px_#f39200] hover:translate-x-[4px] hover:translate-y-[4px] hover:shadow-[4px_4px_0px_#f39200]">
+						Ver Playbook
+					</a>
+				</div>
+
+				<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+					<!-- Card 1 -->
+					<div class="group relative bg-white p-4 border-4 border-[#f39200] shadow-[12px_12px_0px_#f39200] hover:translate-x-[8px] hover:translate-y-[8px] transition-all duration-300">
+						<div class="relative aspect-video overflow-hidden border-2 border-[#201C4E] mb-6 bg-black">
+							<video src="/projects/mkt/ambiente.mp4" autoplay loop muted playsinline class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"></video>
+						</div>
+						<div class="flex justify-between items-end">
+							<div>
+								<div class="text-[#f39200] font-black tracking-widest uppercase text-sm mb-2">Gastronomía Premium</div>
+								<h3 class="text-[#201C4E] text-4xl font-black uppercase">Ambiente Gourmet</h3>
+							</div>
+							<a href="/proyectos/ambiente-gourmet" class="w-12 h-12 bg-[#201C4E] flex items-center justify-center text-white group-hover:bg-[#f39200] transition-colors border-2 border-[#201C4E]">
+								<svg class="w-6 h-6 transform -rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+							</a>
+						</div>
+					</div>
+
+					<!-- Card 2 -->
+					<div class="group relative bg-white p-4 border-4 border-[#f39200] shadow-[12px_12px_0px_#f39200] hover:translate-x-[8px] hover:translate-y-[8px] transition-all duration-300 lg:translate-y-16">
+						<div class="relative aspect-[9/16] md:aspect-video overflow-hidden border-2 border-[#201C4E] mb-6 bg-black">
+							<video src="/projects/mkt/kiwi2.mp4" autoplay loop muted playsinline class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 opacity-90 group-hover:opacity-100"></video>
+						</div>
+						<div class="flex justify-between items-end">
+							<div>
+								<div class="text-[#f39200] font-black tracking-widest uppercase text-sm mb-2">UGC / TikTok</div>
+								<h3 class="text-[#201C4E] text-4xl font-black uppercase">Kiwilimón</h3>
+							</div>
+							<a href="/proyectos/kiwilimon-contenido" class="w-12 h-12 bg-[#201C4E] flex items-center justify-center text-white group-hover:bg-[#f39200] transition-colors border-2 border-[#201C4E]">
+								<svg class="w-6 h-6 transform -rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 5. FINAL HUGE CTA -->
+		<section class="py-32 lg:py-48 bg-white text-center px-6 border-t-8 border-[#f39200] bg-[url('/images/noise.png')] bg-repeat">
+			<div class="max-w-5xl mx-auto">
+				<h2 class="text-7xl md:text-[8rem] font-black text-[#201C4E] uppercase tracking-tighter leading-[0.85] mb-12">
+					Luz, Cámara,<br/>
+					<span class="text-white bg-[#201C4E] px-4">CONVERSIÓN.</span>
+				</h2>
+				<p class="text-2xl text-[#201C4E]/80 font-bold mb-16 max-w-2xl mx-auto">
+					Dale a tu marca el nivel que se merece. Un gran producto necesita un comercial espectacular.
+				</p>
+				<a href="https://wa.me/593982658250" target="_blank" class="inline-block px-12 py-8 bg-[#f39200] text-[#201C4E] font-black text-3xl uppercase tracking-widest border-4 border-[#201C4E] hover:bg-[#201C4E] hover:text-[#f39200] transition-all hover:-translate-y-2 shadow-[16px_16px_0px_#201C4E] hover:shadow-[20px_20px_0px_#f39200]">
+					Grabar Ahora
+				</a>
+			</div>
+		</section>
+
+	</main>
+
+	<!-- FOOTER SIMPLE -->
+	<footer class="bg-[#201C4E] text-white py-12 border-t-4 border-[#f39200]">
+		<div class="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
+			<img src="/images/LOGO.png" alt="Agencia Iceberg" class="h-8 brightness-0 invert" />
+			<p class="text-white/50 font-bold text-sm uppercase tracking-widest">
+				&copy; {new Date().getFullYear()} Agencia Iceberg. Marketing Audiovisual.
+			</p>
+		</div>
+	</footer>
+
+</Layout>
+
+<style>
+	/* Navbar overrides for landing */
+	.navbar {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		z-index: 100;
+		transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+		padding: 1.5rem 0;
+	}
+	
+	.navbar.scrolled {
+		background: rgba(255, 255, 255, 1);
+		padding: 1rem 0;
+		border-bottom: 4px solid #201C4E;
+	}
+
+	.nav-container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 0 1.5rem;
+	}
+
+	@media (min-width: 1024px) {
+		.nav-container { padding: 0 3rem; }
+	}
+
+	.brand-logo-img {
+		height: 40px;
+		width: auto;
+		transition: all 0.3s ease;
+	}
+
+	.nav-actions {
+		display: flex;
+		align-items: center;
+		gap: 1.5rem;
+	}
+
+	.btn-primary {
+		background-color: var(--primary);
+		color: #201C4E;
+		padding: 0.75rem 2rem;
+		border: 2px solid #201C4E;
+		font-weight: 900;
+		text-transform: uppercase;
+		transition: all 0.2s ease;
+		box-shadow: 4px 4px 0px #201C4E;
+	}
+
+	.btn-primary:hover {
+		transform: translate(2px, 2px);
+		box-shadow: 2px 2px 0px #201C4E;
+	}
+
+	.btn-outline {
+		color: #201C4E;
+		font-weight: 900;
+		transition: color 0.3s ease;
+	}
+
+	.btn-outline:hover {
+		color: var(--primary);
+	}
+
+	/* Ticker Tape Animation */
+	@keyframes ticker {
+		0% { transform: translateX(0); }
+		100% { transform: translateX(-50%); }
+	}
+	.animate-ticker {
+		display: inline-block;
+		animation: ticker 20s linear infinite;
+	}
+</style>
+
+<script is:inline>
+	window.addEventListener('scroll', () => {
+		const navbar = document.querySelector('.navbar');
+		if (window.scrollY > 50) {
+			navbar.classList.add('scrolled');
+		} else {
+		}
+	});
+</script>
