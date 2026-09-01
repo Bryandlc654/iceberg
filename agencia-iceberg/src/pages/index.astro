@@ -1,45 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
 ---
 
-<Layout title="Agencia Iceberg - Aceleramos el Crecimiento de tu Negocio">
-	<nav class="navbar">
-		<div class="container nav-container">
-			<div class="logo">
-				<img src="/images/LOGO.png" alt="Agencia Iceberg Logo" class="brand-logo-img" />
-			</div>
-			<!-- Desktop Menu -->
-			<div class="hidden lg:flex items-center gap-8 font-bold text-[#201C4E]">
-				<a href="/" class="text-[#f39200] transition-colors">Inicio</a>
-				<a href="/nosotros" class="hover:text-[#f39200] transition-colors">Nosotros</a>
-								<!-- Servicios Dropdown -->
-				<div class="relative group">
-					<a href="/#servicios" class="hover:text-[#f39200] transition-colors flex items-center gap-1 py-4">
-						Servicios
-						<svg class="w-4 h-4 transform group-hover:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-					</a>
-					<div class="absolute top-12 left-0 w-56 bg-white rounded-2xl shadow-[0_20px_40px_-15px_rgba(32,28,78,0.1)] border border-[#201C4E]/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0 flex flex-col py-2 z-50">
-						<a href="/servicios/diseno-web" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Diseño Web & E-Commerce</a>
-						<a href="/servicios/marketing-audiovisual" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Marketing Audiovisual</a>
-						<a href="/#servicios" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Estrategia Digital</a>
-					</div>
-				</div>
-				<a href="/proyectos" class="hover:text-[#f39200] transition-colors">Proyectos</a>
-				<a href="/blog" class="hover:text-[#f39200] transition-colors">Blog</a>
-				<a href="/contacto" class="hover:text-[#f39200] transition-colors">Contacto</a>
-			</div>
-			
-			<div class="nav-actions">
-								<a href="#contacto" class="btn-primary">
-					Hablemos
-				</a>
-			</div>
-		</div>
-	</nav>
+<Layout title="Agencia de Desarrollo Web en Ecuador | Agencia Iceberg" description="Agencia de desarrollo web en Ecuador: sitios a medida, software a medida y embudos de conversión que multiplican tus resultados. Diseño web, CRM y marketing digital con Agencia Iceberg.">
+	<Navbar transparent active="inicio" />
 
 	<main>
 		<!-- BEGIN: MainHeroSection -->
-		<section class="relative w-full max-w-[1440px] mx-auto min-h-[850px] flex items-center justify-between px-6 lg:px-20 overflow-hidden pt-24 pb-12">
+		<section id="inicio" class="relative w-full max-w-[1440px] mx-auto min-h-[850px] flex items-center justify-between px-6 lg:px-20 overflow-hidden pt-24 pb-12">
 		<!-- Background Elements -->
 		<div aria-hidden="true" class="absolute inset-0 z-0 pointer-events-none overflow-hidden bg-gradient-to-br from-[#ffffff] to-[#f0f4f8]">
 			<!-- Massive Typography Watermark -->
@@ -53,14 +23,14 @@ import Layout from '../layouts/Layout.astro';
 			
 			<!-- Main Headline -->
 			<h1 class="text-5xl lg:text-7xl font-black text-[#201C4E] leading-[1.05] tracking-tight mb-8">
-				Estrategias que <br/>
-				multiplican tus <br/>
-				<span class="text-[#f39200]">Resultados.</span>
+				Agencia de Desarrollo <br/>
+				Web en Ecuador que <br/>
+				<span class="text-[#f39200]">Multiplica Resultados.</span>
 			</h1>
 
 			<!-- Description -->
 			<p class="text-xl text-[#201C4E]/70 mb-10 max-w-lg leading-relaxed font-medium">
-				Transformamos negocios tradicionales en máquinas de adquisición. Desarrollo de software a medida y embudos de venta para dominar tu mercado.
+				Somos la <strong class="font-bold text-[#201C4E]">agencia de desarrollo web en Ecuador</strong> que transforma negocios tradicionales en máquinas de adquisición. Desarrollo de software a medida y embudos de venta para dominar tu mercado.
 			</p>
 
 			<!-- Action Buttons -->
@@ -76,9 +46,9 @@ import Layout from '../layouts/Layout.astro';
 			<!-- Trust Indicators -->
 			<div class="mt-12 flex items-center gap-4">
 				<div class="flex -space-x-3">
-					<img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="User"/>
-					<img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=100&q=80" alt="User"/>
-					<img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="User"/>
+					<img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="User" loading="lazy" decoding="async"/>
+					<img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=100&q=80" alt="User" loading="lazy" decoding="async"/>
+					<img class="w-10 h-10 rounded-full border-2 border-white object-cover" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="User" loading="lazy" decoding="async"/>
 					<div class="w-10 h-10 rounded-full border-2 border-white bg-[#eef2f6] flex items-center justify-center text-xs font-bold text-[#201C4E]">+50</div>
 				</div>
 				<div class="text-sm font-semibold text-[#201C4E]/70 leading-tight">
@@ -122,7 +92,7 @@ import Layout from '../layouts/Layout.astro';
 			</svg>
 		</div>
 		</div>
-		<div class="flex justify-between w-full text-[10px] text-gray-500 font-bold px-2">
+		<div class="flex justify-between w-full text-xs text-gray-500 font-bold px-2">
 		<div class="flex flex-col items-center">
 		<span class="flex items-center gap-1 before:content-[''] before:w-1.5 before:h-1.5 before:bg-[#f39200] before:rounded-sm">ACTIVOS</span>
 		<span class="text-sm font-extrabold text-[#0a192f] mt-0.5">38%</span>
@@ -259,18 +229,18 @@ import Layout from '../layouts/Layout.astro';
 						<div class="about-line"></div>
 					</div>
 					<h2 class="about-title">
-						Iceberg Digital es una agencia impulsada por resultados.
+						Agencia Iceberg es una agencia de desarrollo web en Ecuador impulsada por resultados.
 					</h2>
 					
 					<div class="about-glass-panel">
 						<div class="about-desc">
 							<p>
-								Ayudamos a las marcas a crecer a través de estrategias inteligentes, embudos de venta y campañas de alto rendimiento. Desde la automatización con software CRM hasta Ads de conversión, creamos sistemas a medida que escalan tu negocio.
+								Ayudamos a las marcas a crecer a través de estrategias inteligentes, embudos de venta y campañas de alto rendimiento. Como <a href="/servicios/diseno-web" class="font-bold text-[#f39200] hover:underline">agencia de desarrollo web en Ecuador</a>, creamos sistemas a medida: desde el <a href="/servicios/diseno-web" class="font-bold text-[#f39200] hover:underline">desarrollo web</a> y la automatización con software CRM hasta Ads de conversión que escalan tu negocio.
 							</p>
 						</div>
 						<div class="about-profile">
 							<div class="profile-info">
-								<img src="/images/ceo_portrait.jpg" alt="CEO" />
+								<img src="/images/ceo_portrait.jpg" alt="CEO"  loading="lazy" decoding="async"/>
 								<div>
 									<h3>Director Ejecutivo</h3>
 									<p>Fundador & CEO</p>
@@ -330,9 +300,9 @@ import Layout from '../layouts/Layout.astro';
 						<div class="s-header-line"></div>
 					</div>
 					<h2 class="s-main-title">
-						Agencia Iceberg ofrece una suite completa de
+						Agencia Iceberg ofrece desarrollo web y una
 						<br/>
-						servicios digitales
+						suite completa de servicios digitales
 						<span class="s-dot"></span>
 					</h2>
 				</div>
@@ -376,7 +346,7 @@ import Layout from '../layouts/Layout.astro';
 							</div>
 						</div>
 						<div class="s-card-img">
-							<img src="/images/funnel_icon_1787073656797.jpg" alt="Embudos de conversión" />
+							<img src="/images/funnel_icon_1787073656797.jpg" alt="Embudos de conversión"  loading="lazy" decoding="async"/>
 						</div>
 					</div>
 
@@ -384,7 +354,7 @@ import Layout from '../layouts/Layout.astro';
 					<div class="s-card s-card-2">
 						<div class="s-card-border"></div>
 						<div class="s-card-img">
-							<img src="/images/crm_icon_1787073628794.jpg" alt="Software CRM" />
+							<img src="/images/crm_icon_1787073628794.jpg" alt="Software CRM"  loading="lazy" decoding="async"/>
 						</div>
 						<div class="s-card-content">
 							<h3 class="s-card-title">
@@ -456,7 +426,7 @@ import Layout from '../layouts/Layout.astro';
 							</div>
 						</div>
 						<div class="s-card-img">
-							<img src="/images/ads_icon_1787073688864.jpg" alt="Publicidad Pagada" />
+							<img src="/images/ads_icon_1787073688864.jpg" alt="Publicidad Pagada"  loading="lazy" decoding="async"/>
 						</div>
 					</div>
 
@@ -476,7 +446,7 @@ import Layout from '../layouts/Layout.astro';
 						¿Tienes un proyecto?
 					</h2>
 					<p class="project-desc">
-						Queremos escuchar sobre tu próximo gran reto. Conectemos y exploremos cómo nuestro equipo puede impulsar tus metas hacia el éxito.
+						¿Buscas una <strong class="font-bold text-white">agencia de desarrollo web en Ecuador</strong> para tu próximo gran reto? Conectemos y exploremos cómo nuestro equipo puede impulsar tus metas hacia el éxito con desarrollo web y software a medida.
 					</p>
 					
 					<a class="project-btn" href="https://wa.me/593982658250" target="_blank">
@@ -560,17 +530,17 @@ import Layout from '../layouts/Layout.astro';
 					<div class="wu-center-col">
 						<div class="wu-carousel-mask">
 							<div class="wu-carousel-track">
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYnH9T8dI6jTVM80Sl5ERZa_0HZScMlv-Onnn370hwMiOqzRc2UKiBHVVI8ws9G_rGEqEiwmhCf4M-KhTwHLhCQ0I3sB6PoGFDxBQTF8i94xejujmclaOim1fBuHPhFetJaZwYAp5NhUPnk6eVmAzQrxumcl2CgF7sTHUqqYi-rHGxRwzA5Xn1n15ERvDVrcS1YtHTX0ATojcb4p88R0ImEn98zr8Ft5odn1qywdvwSQgNLHzbIqXh" alt="Team" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzMRRSl6VJenqzMeCH0W2LZjEWG08Hgy8zXEfPFT6uA8zzzXzoYSGvVJJ_FH9Bj710-JZo071-mSYPBCJ0lWEwzHaZLpyfCtfv8zC6EUWK7gDBVVPXsmBXy9rbl3j9wMm_14mawa33SIfxXaLqU3_PiHY1mKMihPOBE7Z93sUePsX07VlMpPGk6Ux7SrcMKM9KdPBJjFIyYhvKUT0k3QuC_1IlNWTR1MhuRkM0KWES-gzzJKHF24qG" alt="Mobile" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCSyMslvwQYCEehj9lcpfV_R3d2ucXeI5NOsNSXiExLrkqbrWRrQ2fGYBTO-4bBpAonoy1YZMYmhe2RIJ1mfrM8xmCQm9QMS3YVD0uphep_SW8wVn89aN2eLMRh31AWwSw0iw8ev2Wer4pX_QMwYUbPAsl0IFM-SU7bSEgdobr977NdXuq96LfZEX4_cxQw7GKFi4RDOh7pcIhvu06YnyO_jtAJeb6KIwBg4YXwmD0k7yZffX3lXEN" alt="Collab" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlSXI4Dmd0CZjCr49rCMwvksogjyDUQnTrUIe25BxxmwWCfk1KLduwk42qr9RWBwfZa50ICYqtt6XjdL2cVx7Ev9hbizCdKTzN9tijNV0tDT16DAaHxfM1QdHJEew9ODyX_Awym7yQgI2jr_8g_n8CMvWKvDJ86OlBiJQQAKAnolQkbYxVVHtkfmzvUsSbSeJVzKcq4rp8PpXfWtW_zxo2LFTweDlrNHq4VSJXWI7Etv2R369CIm6H" alt="Women" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHIF5QtkpJoEfJ_iDSEmScIgqoji5mbKlODBXazeOSEy0u8OJbAxVf4SaQL-HqZZUwsfctXX3fr8nccJr-lw6sn2rbKt_76FMDpVkr7av66wD_Dyllnn3o3m6ffnavgAN_18vNE5_qzyOC_0KKV4BM8qhjv_D6yXiHtjcrJQpAjLbBKfSTT4AVNkCaZGgch2Ff4ygWsZUin6qNQR3NR9gZ_2M6G43jODO-__HwUrBU6jnL8JstPXEz" alt="Smile" />
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYnH9T8dI6jTVM80Sl5ERZa_0HZScMlv-Onnn370hwMiOqzRc2UKiBHVVI8ws9G_rGEqEiwmhCf4M-KhTwHLhCQ0I3sB6PoGFDxBQTF8i94xejujmclaOim1fBuHPhFetJaZwYAp5NhUPnk6eVmAzQrxumcl2CgF7sTHUqqYi-rHGxRwzA5Xn1n15ERvDVrcS1YtHTX0ATojcb4p88R0ImEn98zr8Ft5odn1qywdvwSQgNLHzbIqXh" alt="Team"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzMRRSl6VJenqzMeCH0W2LZjEWG08Hgy8zXEfPFT6uA8zzzXzoYSGvVJJ_FH9Bj710-JZo071-mSYPBCJ0lWEwzHaZLpyfCtfv8zC6EUWK7gDBVVPXsmBXy9rbl3j9wMm_14mawa33SIfxXaLqU3_PiHY1mKMihPOBE7Z93sUePsX07VlMpPGk6Ux7SrcMKM9KdPBJjFIyYhvKUT0k3QuC_1IlNWTR1MhuRkM0KWES-gzzJKHF24qG" alt="Mobile"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCSyMslvwQYCEehj9lcpfV_R3d2ucXeI5NOsNSXiExLrkqbrWRrQ2fGYBTO-4bBpAonoy1YZMYmhe2RIJ1mfrM8xmCQm9QMS3YVD0uphep_SW8wVn89aN2eLMRh31AWwSw0iw8ev2Wer4pX_QMwYUbPAsl0IFM-SU7bSEgdobr977NdXuq96LfZEX4_cxQw7GKFi4RDOh7pcIhvu06YnyO_jtAJeb6KIwBg4YXwmD0k7yZffX3lXEN" alt="Collab"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlSXI4Dmd0CZjCr49rCMwvksogjyDUQnTrUIe25BxxmwWCfk1KLduwk42qr9RWBwfZa50ICYqtt6XjdL2cVx7Ev9hbizCdKTzN9tijNV0tDT16DAaHxfM1QdHJEew9ODyX_Awym7yQgI2jr_8g_n8CMvWKvDJ86OlBiJQQAKAnolQkbYxVVHtkfmzvUsSbSeJVzKcq4rp8PpXfWtW_zxo2LFTweDlrNHq4VSJXWI7Etv2R369CIm6H" alt="Women"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHIF5QtkpJoEfJ_iDSEmScIgqoji5mbKlODBXazeOSEy0u8OJbAxVf4SaQL-HqZZUwsfctXX3fr8nccJr-lw6sn2rbKt_76FMDpVkr7av66wD_Dyllnn3o3m6ffnavgAN_18vNE5_qzyOC_0KKV4BM8qhjv_D6yXiHtjcrJQpAjLbBKfSTT4AVNkCaZGgch2Ff4ygWsZUin6qNQR3NR9gZ_2M6G43jODO-__HwUrBU6jnL8JstPXEz" alt="Smile"  loading="lazy" decoding="async"/>
 								<!-- Duplicate for infinite scroll loop -->
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYnH9T8dI6jTVM80Sl5ERZa_0HZScMlv-Onnn370hwMiOqzRc2UKiBHVVI8ws9G_rGEqEiwmhCf4M-KhTwHLhCQ0I3sB6PoGFDxBQTF8i94xejujmclaOim1fBuHPhFetJaZwYAp5NhUPnk6eVmAzQrxumcl2CgF7sTHUqqYi-rHGxRwzA5Xn1n15ERvDVrcS1YtHTX0ATojcb4p88R0ImEn98zr8Ft5odn1qywdvwSQgNLHzbIqXh" alt="Team" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzMRRSl6VJenqzMeCH0W2LZjEWG08Hgy8zXEfPFT6uA8zzzXzoYSGvVJJ_FH9Bj710-JZo071-mSYPBCJ0lWEwzHaZLpyfCtfv8zC6EUWK7gDBVVPXsmBXy9rbl3j9wMm_14mawa33SIfxXaLqU3_PiHY1mKMihPOBE7Z93sUePsX07VlMpPGk6Ux7SrcMKM9KdPBJjFIyYhvKUT0k3QuC_1IlNWTR1MhuRkM0KWES-gzzJKHF24qG" alt="Mobile" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCSyMslvwQYCEehj9lcpfV_R3d2ucXeI5NOsNSXiExLrkqbrWRrQ2fGYBTO-4bBpAonoy1YZMYmhe2RIJ1mfrM8xmCQm9QMS3YVD0uphep_SW8wVn89aN2eLMRh31AWwSw0iw8ev2Wer4pX_QMwYUbPAsl0IFM-SU7bSEgdobr977NdXuq96LfZEX4_cxQw7GKFi4RDOh7pcIhvu06YnyO_jtAJeb6KIwBg4YXwmD0k7yZffX3lXEN" alt="Collab" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlSXI4Dmd0CZjCr49rCMwvksogjyDUQnTrUIe25BxxmwWCfk1KLduwk42qr9RWBwfZa50ICYqtt6XjdL2cVx7Ev9hbizCdKTzN9tijNV0tDT16DAaHxfM1QdHJEew9ODyX_Awym7yQgI2jr_8g_n8CMvWKvDJ86OlBiJQQAKAnolQkbYxVVHtkfmzvUsSbSeJVzKcq4rp8PpXfWtW_zxo2LFTweDlrNHq4VSJXWI7Etv2R369CIm6H" alt="Women" />
-								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHIF5QtkpJoEfJ_iDSEmScIgqoji5mbKlODBXazeOSEy0u8OJbAxVf4SaQL-HqZZUwsfctXX3fr8nccJr-lw6sn2rbKt_76FMDpVkr7av66wD_Dyllnn3o3m6ffnavgAN_18vNE5_qzyOC_0KKV4BM8qhjv_D6yXiHtjcrJQpAjLbBKfSTT4AVNkCaZGgch2Ff4ygWsZUin6qNQR3NR9gZ_2M6G43jODO-__HwUrBU6jnL8JstPXEz" alt="Smile" />
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYnH9T8dI6jTVM80Sl5ERZa_0HZScMlv-Onnn370hwMiOqzRc2UKiBHVVI8ws9G_rGEqEiwmhCf4M-KhTwHLhCQ0I3sB6PoGFDxBQTF8i94xejujmclaOim1fBuHPhFetJaZwYAp5NhUPnk6eVmAzQrxumcl2CgF7sTHUqqYi-rHGxRwzA5Xn1n15ERvDVrcS1YtHTX0ATojcb4p88R0ImEn98zr8Ft5odn1qywdvwSQgNLHzbIqXh" alt="Team"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzMRRSl6VJenqzMeCH0W2LZjEWG08Hgy8zXEfPFT6uA8zzzXzoYSGvVJJ_FH9Bj710-JZo071-mSYPBCJ0lWEwzHaZLpyfCtfv8zC6EUWK7gDBVVPXsmBXy9rbl3j9wMm_14mawa33SIfxXaLqU3_PiHY1mKMihPOBE7Z93sUePsX07VlMpPGk6Ux7SrcMKM9KdPBJjFIyYhvKUT0k3QuC_1IlNWTR1MhuRkM0KWES-gzzJKHF24qG" alt="Mobile"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCSyMslvwQYCEehj9lcpfV_R3d2ucXeI5NOsNSXiExLrkqbrWRrQ2fGYBTO-4bBpAonoy1YZMYmhe2RIJ1mfrM8xmCQm9QMS3YVD0uphep_SW8wVn89aN2eLMRh31AWwSw0iw8ev2Wer4pX_QMwYUbPAsl0IFM-SU7bSEgdobr977NdXuq96LfZEX4_cxQw7GKFi4RDOh7pcIhvu06YnyO_jtAJeb6KIwBg4YXwmD0k7yZffX3lXEN" alt="Collab"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlSXI4Dmd0CZjCr49rCMwvksogjyDUQnTrUIe25BxxmwWCfk1KLduwk42qr9RWBwfZa50ICYqtt6XjdL2cVx7Ev9hbizCdKTzN9tijNV0tDT16DAaHxfM1QdHJEew9ODyX_Awym7yQgI2jr_8g_n8CMvWKvDJ86OlBiJQQAKAnolQkbYxVVHtkfmzvUsSbSeJVzKcq4rp8PpXfWtW_zxo2LFTweDlrNHq4VSJXWI7Etv2R369CIm6H" alt="Women"  loading="lazy" decoding="async"/>
+								<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHIF5QtkpJoEfJ_iDSEmScIgqoji5mbKlODBXazeOSEy0u8OJbAxVf4SaQL-HqZZUwsfctXX3fr8nccJr-lw6sn2rbKt_76FMDpVkr7av66wD_Dyllnn3o3m6ffnavgAN_18vNE5_qzyOC_0KKV4BM8qhjv_D6yXiHtjcrJQpAjLbBKfSTT4AVNkCaZGgch2Ff4ygWsZUin6qNQR3NR9gZ_2M6G43jODO-__HwUrBU6jnL8JstPXEz" alt="Smile"  loading="lazy" decoding="async"/>
 							</div>
 						</div>
 					</div>
@@ -620,7 +590,7 @@ import Layout from '../layouts/Layout.astro';
 				</div>
 			</div>
 			
-			<a href="#" class="scroll-top-btn">
+			<a href="#inicio" class="scroll-top-btn" aria-label="Volver arriba">
 				<svg fill="none" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg">
 					<path d="M18 15L12 9L6 15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
 				</svg>
@@ -695,7 +665,7 @@ import Layout from '../layouts/Layout.astro';
 			<!-- Main Project Card 1: Kiwilimón -->
 			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-10 sticky top-32">
 				<div class="relative h-80 w-full overflow-hidden group">
-					<img alt="Kiwilimón Helados" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/kiwi.png"/>
+					<img alt="Kiwilimón Helados" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/kiwi.png" loading="lazy" decoding="async"/>
 					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
 					<div class="absolute top-6 left-6 flex gap-2">
 						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
@@ -725,7 +695,7 @@ import Layout from '../layouts/Layout.astro';
 			<!-- Main Project Card 2: Todo en Pesca -->
 			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-20 sticky top-36 shadow-2xl mt-8">
 				<div class="relative h-80 w-full overflow-hidden group">
-					<img alt="Todo en Pesca" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/todoenpesca.png"/>
+					<img alt="Todo en Pesca" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/todoenpesca.png" loading="lazy" decoding="async"/>
 					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
 					<div class="absolute top-6 left-6 flex gap-2">
 						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
@@ -745,7 +715,7 @@ import Layout from '../layouts/Layout.astro';
 					</div>
 					<h3 class="text-3xl font-black mb-3 text-[#201C4E]">Todo en Pesca</h3>
 					<p class="text-[#201C4E]/70 text-sm mb-8 font-medium max-w-md line-clamp-3">La tienda de pesca más completa del Ecuador. Pasión por el deporte, compromiso con la naturaleza.</p>
-					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="https://kiwilimonhelado.com/" target="_blank" rel="noopener noreferrer">
+					<a class="group inline-flex items-center text-[#f39200] font-bold text-sm tracking-wide uppercase" href="/proyectos" rel="noopener noreferrer">
 						Visitar Proyecto
 						<svg class="w-5 h-5 ml-2 transform transition-transform group-hover:translate-x-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
 					</a>
@@ -755,7 +725,7 @@ import Layout from '../layouts/Layout.astro';
 			<!-- Main Project Card 3: Casagro -->
 			<div class="glass-card-portfolio rounded-3xl overflow-hidden border border-[#201C4E]/10 transition-transform hover:-translate-y-2 duration-300 z-30 sticky top-40 shadow-2xl mt-8">
 				<div class="relative h-80 w-full overflow-hidden group">
-					<img alt="Casagro" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/casagro.png"/>
+					<img alt="Casagro" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="/projects/web/casagro.png" loading="lazy" decoding="async"/>
 					<div class="absolute inset-0 bg-gradient-to-t from-[#201C4E]/80 to-transparent opacity-60"></div>
 					<div class="absolute top-6 left-6 flex gap-2">
 						<div class="bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-white/20 shadow-sm">
@@ -826,85 +796,7 @@ import Layout from '../layouts/Layout.astro';
 	</main>
 
 	<!-- Footer Section -->
-	<footer class="bg-white border-t border-gray-100 pt-20 pb-10">
-		<div class="container mx-auto px-6 lg:px-12">
-			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8 mb-16">
-				<!-- Brand Column -->
-				<div class="lg:col-span-2">
-					<img src="/images/LOGO.png" alt="Agencia Iceberg Logo" class="h-[75px] w-auto mb-6" />
-					<p class="text-[#201C4E]/70 text-lg mb-8 max-w-sm font-medium">
-						Estrategias de marketing digital, desarrollo de software y experiencias web diseñadas para escalar tu negocio al siguiente nivel.
-					</p>
-					<!-- Social Icons -->
-					<div class="flex gap-4">
-						<a href="#" class="w-12 h-12 rounded-full bg-[#f8fafc] flex items-center justify-center text-[#201C4E] hover:bg-[#f39200] hover:text-white transition-colors border border-gray-100">
-							<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
-						</a>
-						<a href="#" class="w-12 h-12 rounded-full bg-[#f8fafc] flex items-center justify-center text-[#201C4E] hover:bg-[#f39200] hover:text-white transition-colors border border-gray-100">
-							<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-						</a>
-						<a href="#" class="w-12 h-12 rounded-full bg-[#f8fafc] flex items-center justify-center text-[#201C4E] hover:bg-[#f39200] hover:text-white transition-colors border border-gray-100">
-							<svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-						</a>
-					</div>
-				</div>
-				
-				<!-- Links Column 1 -->
-				<div>
-					<h4 class="text-[#201C4E] font-black text-xl mb-6">Servicios</h4>
-					<ul class="space-y-4">
-						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Desarrollo Web</a></li>
-						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Marketing B2B</a></li>
-						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">SEO & SEM</a></li>
-						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Branding</a></li>
-					</ul>
-				</div>
-
-				<!-- Links Column 2 -->
-				<div>
-					<h4 class="text-[#201C4E] font-black text-xl mb-6">Agencia</h4>
-					<ul class="space-y-4">
-						<li><a href="#" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Sobre Nosotros</a></li>
-						<li><a href="/proyectos" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Proyectos</a></li>
-						<li><a href="#servicios" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Metodología</a></li>
-						<li><a href="/contacto" class="text-[#201C4E]/70 hover:text-[#f39200] transition-colors font-medium">Contacto</a></li>
-					</ul>
-				</div>
-
-				<!-- Contact Column -->
-				<div>
-					<h4 class="text-[#201C4E] font-black text-xl mb-6">Contacto</h4>
-					<ul class="space-y-4">
-						<li class="flex items-start gap-3">
-							<svg class="w-6 h-6 text-[#f39200] mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-							<span class="text-[#201C4E]/70 font-medium">Torre Empresarial, Piso 4</span>
-						</li>
-						<li class="flex items-center gap-3">
-							<svg class="w-6 h-6 text-[#f39200]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-							<span class="text-[#201C4E]/70 font-medium">hola@agenciaiceberg.com</span>
-						</li>
-						<li class="flex items-center gap-3">
-							<svg class="w-6 h-6 text-[#f39200]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-							<span class="text-[#201C4E]/70 font-medium">+1 234 567 8900</span>
-						</li>
-					</ul>
-				</div>
-			</div>
-
-			<!-- Copyright Bar -->
-			<div class="border-t border-[#201C4E]/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
-				<p class="text-[#201C4E]/50 font-medium text-sm">
-					&copy; {new Date().getFullYear()} Agencia Iceberg. Todos los derechos reservados.
-				</p>
-				<div class="flex gap-6">
-					<a href="#" class="text-[#201C4E]/50 hover:text-[#f39200] text-sm font-medium transition-colors">Términos Legales</a>
-					<a href="#" class="text-[#201C4E]/50 hover:text-[#f39200] text-sm font-medium transition-colors">Política de Privacidad</a>
-				</div>
-			</div>
-		</div>
-	</footer>
-
-<script is:inline>
+	<script is:inline>
 	document.addEventListener("DOMContentLoaded", function() {
 		const video = document.getElementById("about-video");
 		if (video) {
@@ -922,275 +814,10 @@ import Layout from '../layouts/Layout.astro';
 	});
 </script>
 
+<Footer />
 </Layout>
 
 <style>
-	/* Navbar */
-	.navbar {
-		position: fixed;
-		top: 0;
-		left: 0;
-		width: 100%;
-		background: transparent;
-		border-bottom: 1px solid transparent;
-		z-index: 100;
-		padding: 1.5rem 0;
-		transition: background 0.3s ease, padding 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
-	}
-	.navbar.scrolled {
-		background: rgba(255, 255, 255, 0.85);
-		backdrop-filter: blur(12px);
-		-webkit-backdrop-filter: blur(12px);
-		border-bottom: 1px solid rgba(0,0,0,0.05);
-		padding: 1rem 0;
-	}
-	.nav-container {
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-	}
-	.logo {
-		display: flex;
-		align-items: center;
-	}
-	.brand-logo-img {
-		height: 75px;
-		width: auto;
-		display: block;
-		object-fit: contain;
-	}
-	.nav-actions {
-		display: flex;
-		gap: 1rem;
-		align-items: center;
-	}
-	
-	/* Buttons */
-	.btn-primary {
-		background: var(--primary);
-		color: white;
-		padding: 0.75rem 1.5rem;
-		border-radius: 100px;
-		font-weight: 600;
-		font-size: 0.95rem;
-		transition: var(--transition);
-		box-shadow: 0 4px 14px rgba(243, 146, 0, 0.25);
-	}
-	.btn-primary:hover {
-		background: var(--primary-hover);
-		transform: translateY(-2px);
-		box-shadow: 0 6px 20px rgba(243, 146, 0, 0.35);
-	}
-	.btn-outline {
-		color: var(--text-main);
-		padding: 0.75rem 1.5rem;
-		border-radius: 100px;
-		font-weight: 600;
-		font-size: 0.95rem;
-		transition: var(--transition);
-		border: 1px solid rgba(0,0,0,0.1);
-	}
-	.btn-outline:hover {
-		background: var(--bg-main);
-		border-color: rgba(0,0,0,0.2);
-	}
-	.btn-ghost {
-		color: var(--text-muted);
-		padding: 0.75rem 1.5rem;
-		font-weight: 600;
-		font-size: 0.95rem;
-		transition: var(--transition);
-	}
-	.btn-ghost:hover {
-		color: var(--text-main);
-	}
-	.btn-large {
-		padding: 1rem 2rem;
-		font-size: 1.05rem;
-	}
-	
-	/* Premium Linear-Style Hero */
-	.hero-premium {
-		padding-top: 150px;
-		padding-bottom: 100px;
-		position: relative;
-		overflow: hidden;
-		background-color: var(--bg-main);
-	}
-	
-	.premium-container {
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		position: relative;
-		z-index: 10;
-	}
-	.premium-content {
-		text-align: center;
-		max-width: 800px;
-		margin-bottom: 5rem;
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-	}
-	.premium-badge {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-		background: white;
-		border: 1px solid rgba(0,0,0,0.05);
-		padding: 0.5rem 1rem;
-		border-radius: 100px;
-		font-size: 0.85rem;
-		font-weight: 600;
-		box-shadow: 0 4px 20px rgba(0,0,0,0.04);
-		margin-bottom: 2rem;
-	}
-	.pulse-dot {
-		width: 8px;
-		height: 8px;
-		background-color: #25D366;
-		border-radius: 50%;
-		box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
-		animation: pulse-dot 2s infinite;
-	}
-	@keyframes pulse-dot {
-		0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
-		70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
-		100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
-	}
-	.premium-title {
-		font-size: clamp(3.5rem, 8vw, 5.5rem);
-		font-weight: 800;
-		line-height: 1.1;
-		letter-spacing: -2px;
-		margin-bottom: 1.5rem;
-		color: var(--text-main);
-	}
-	.text-gradient {
-		background: linear-gradient(135deg, var(--primary) 0%, #FFB74D 100%);
-		-webkit-background-clip: text;
-		-webkit-text-fill-color: transparent;
-		background-clip: text;
-	}
-	.premium-subtitle {
-		font-size: 1.25rem;
-		color: var(--text-muted);
-		line-height: 1.6;
-		margin-bottom: 2.5rem;
-		max-width: 650px;
-	}
-	.premium-actions {
-		display: flex;
-		gap: 1rem;
-		justify-content: center;
-	}
-	
-	/* Premium Visual */
-	.premium-visual {
-		width: 100%;
-		max-width: 1000px;
-		perspective: 2000px;
-	}
-	.glass-dashboard {
-		position: relative;
-		background: rgba(255, 255, 255, 0.7);
-		backdrop-filter: blur(20px);
-		border-radius: 24px;
-		border: 1px solid rgba(255,255,255,0.8);
-		box-shadow: 0 30px 60px rgba(0,0,0,0.08), 0 0 0 1px rgba(0,0,0,0.02);
-		padding: 1rem;
-		transform: rotateX(5deg) translateY(0);
-		transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
-		animation: float-dashboard 6s ease-in-out infinite;
-	}
-	.glass-dashboard:hover {
-		transform: rotateX(0deg) translateY(-10px);
-	}
-	@keyframes float-dashboard {
-		0% { transform: rotateX(5deg) translateY(0px); }
-		50% { transform: rotateX(5deg) translateY(-15px); }
-		100% { transform: rotateX(5deg) translateY(0px); }
-	}
-	.mac-header {
-		display: flex;
-		gap: 8px;
-		padding: 0.5rem 1rem 1rem 0.5rem;
-	}
-	.dot {
-		width: 12px;
-		height: 12px;
-		border-radius: 50%;
-	}
-	.dot.red { background: #FF5F56; }
-	.dot.yellow { background: #FFBD2E; }
-	.dot.green { background: #27C93F; }
-	
-	.dashboard-img {
-		width: 100%;
-		border-radius: 12px;
-		box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05);
-	}
-	
-	/* Floating Elements */
-	.float-item {
-		position: absolute;
-		background: rgba(255,255,255,0.95);
-		backdrop-filter: blur(10px);
-		padding: 1rem 1.5rem;
-		border-radius: 16px;
-		box-shadow: 0 15px 35px rgba(0,0,0,0.1);
-		display: flex;
-		align-items: center;
-		gap: 1rem;
-		border: 1px solid rgba(0,0,0,0.05);
-		z-index: 20;
-	}
-	.left-float {
-		bottom: 10%;
-		left: -5%;
-		animation: float-left 7s ease-in-out infinite;
-	}
-	.right-float {
-		top: 30%;
-		right: -5%;
-		animation: float-right 8s ease-in-out infinite 1s;
-	}
-	@keyframes float-left {
-		0% { transform: translateY(0px) rotate(-2deg); }
-		50% { transform: translateY(-20px) rotate(2deg); }
-		100% { transform: translateY(0px) rotate(-2deg); }
-	}
-	@keyframes float-right {
-		0% { transform: translateY(0px) rotate(2deg); }
-		50% { transform: translateY(20px) rotate(-2deg); }
-		100% { transform: translateY(0px) rotate(2deg); }
-	}
-	.float-icon {
-		font-size: 2rem;
-		background: var(--primary-light);
-		width: 50px;
-		height: 50px;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		border-radius: 12px;
-	}
-	.float-info {
-		display: flex;
-		flex-direction: column;
-	}
-	.float-val {
-		font-size: 1.25rem;
-		font-weight: 800;
-		color: var(--text-main);
-	}
-	.float-lbl {
-		font-size: 0.85rem;
-		color: var(--text-muted);
-		font-weight: 600;
-	}
-
 	/* About Section */
 	.about-section {
 		background-color: var(--text-main);
@@ -1867,27 +1494,6 @@ import Layout from '../layouts/Layout.astro';
 		color: white;
 	}
 
-	/* Footer */
-	.footer {
-		background: white;
-		padding: 3rem 0;
-		border-top: 1px solid rgba(0,0,0,0.05);
-	}
-	.footer-container {
-		display: flex;
-		justify-content: space-between;
-		align-items: center;
-	}
-	.footer-brand p {
-		color: var(--text-muted);
-		font-size: 0.9rem;
-		margin-top: 0.5rem;
-	}
-	.footer-copyright {
-		color: var(--text-muted);
-		font-size: 0.9rem;
-	}
-
 	/* Responsive */
 	@media (max-width: 992px) {
 		.about-container {
@@ -2109,19 +1715,6 @@ import Layout from '../layouts/Layout.astro';
 					ease: "power3.out"
 				});
 			});
-		}
-
-		// Navbar Scroll Effect
-		const navbar = document.querySelector('.navbar');
-		if(navbar) {
-			window.addEventListener('scroll', () => {
-				if(window.scrollY > 50) {
-					navbar.classList.add('scrolled');
-				} else {
-					navbar.classList.remove('scrolled');
-				}
-			});
-			if(window.scrollY > 50) navbar.classList.add('scrolled');
 		}
 
 		// Video Audio Toggle

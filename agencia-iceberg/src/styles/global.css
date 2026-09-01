@@ -1,0 +1,68 @@
+@layer theme, base, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* ===== Base reset & design tokens ===== */
+:root {
+	--primary: #F39200;
+	--primary-hover: #E58100;
+	--primary-light: #FEF4E5;
+	--text-main: #201C4E;
+	--text-muted: #3A356A;
+	--bg-main: #F7F9FC;
+	--bg-surface: #FFFFFF;
+	--accent-ice: #EFEAF6;
+	--transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+	--radius-lg: 24px;
+	--radius-md: 16px;
+	--shadow-sm: 0 4px 20px rgba(32, 28, 78, 0.04);
+	--shadow-md: 0 12px 40px rgba(32, 28, 78, 0.08);
+	--shadow-hover: 0 20px 60px rgba(243, 146, 0, 0.15);
+}
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	margin: 0;
+	width: 100%;
+	min-height: 100vh;
+	font-family: 'Plus Jakarta Sans', sans-serif;
+	background-color: var(--bg-main);
+	color: var(--text-main);
+	scroll-behavior: smooth;
+	overflow-x: clip;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+button {
+	font-family: inherit;
+	cursor: pointer;
+	border: none;
+	background: none;
+}
+
+/* ===== Layout container (override Tailwind's default .container utility) ===== */
+@layer utilities {
+	.container {
+		width: 100%;
+		max-width: 1280px;
+		margin: 0 auto;
+		padding: 0 2rem;
+	}
+}

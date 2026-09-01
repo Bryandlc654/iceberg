@@ -1,0 +1,198 @@
+---
+interface Props {
+	transparent?: boolean;
+	active?: 'inicio' | 'nosotros' | 'servicios' | 'proyectos' | 'blog' | 'contacto';
+}
+
+const { transparent = false, active } = Astro.props;
+const navClass = transparent ? 'navbar' : 'navbar scrolled';
+
+const links = [
+	{ href: '/', label: 'Inicio', key: 'inicio' },
+	{ href: '/nosotros', label: 'Nosotros', key: 'nosotros' },
+	{ href: '/proyectos', label: 'Proyectos', key: 'proyectos' },
+	{ href: '/blog', label: 'Blog', key: 'blog' },
+	{ href: '/contacto', label: 'Contacto', key: 'contacto' },
+];
+
+const isActive = (key: string) => active === key;
+const servicesActive = active === 'servicios';
+---
+
+<nav class={navClass}>
+	<div class="container nav-container relative z-50">
+		<div class="logo">
+			<a href="/">
+				<img src="/images/LOGO.png" alt="Agencia Iceberg Logo" class="brand-logo-img" />
+			</a>
+		</div>
+
+		<!-- Desktop Menu -->
+		<div class="hidden lg:flex items-center gap-8 font-bold text-[#201C4E]">
+			{
+				links.map((link) => (
+					<a
+						href={link.href}
+						class:list={['hover:text-[#f39200] transition-colors', isActive(link.key) && 'text-[#f39200]']}
+					>
+						{link.label}
+					</a>
+				))
+			}
+
+			<!-- Servicios Dropdown -->
+			<div class="relative group">
+				<a
+					href="/#servicios"
+					class:list={[
+						'transition-colors flex items-center gap-1 py-4',
+						servicesActive ? 'text-[#f39200]' : 'hover:text-[#f39200]',
+					]}
+				>
+					Servicios
+					<svg class="w-4 h-4 transform group-hover:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+				</a>
+				<div class="absolute top-12 left-0 w-56 bg-white rounded-2xl shadow-[0_20px_40px_-15px_rgba(32,28,78,0.1)] border border-[#201C4E]/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0 flex flex-col py-2 z-50">
+					<a href="/servicios/diseno-web" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Diseño Web &amp; E-Commerce</a>
+					<a href="/servicios/marketing-audiovisual" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Marketing Audiovisual</a>
+					<a href="/#servicios" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Estrategia Digital</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="nav-actions hidden lg:flex items-center gap-4">
+			<a href="/#contacto" class="btn-primary">Hablemos</a>
+		</div>
+
+		<!-- Mobile Menu Button -->
+		<button class="mobile-menu-btn flex lg:hidden text-[#201C4E] focus:outline-none ml-auto items-center" aria-label="Toggle menu" style="z-index: 101;">
+			<svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+				<path class="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+				<path class="menu-icon-close hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" style="display: none;"></path>
+			</svg>
+		</button>
+	</div>
+
+	<!-- Mobile Menu -->
+	<div class="mobile-menu hidden fixed inset-0 bg-white z-40 overflow-y-auto pt-[120px]" style="display: none; flex-direction: column;">
+		<div class="flex flex-col p-6 gap-6 text-lg font-bold text-[#201C4E]">
+			<a href="/" class="hover:text-[#f39200] transition-colors border-b border-gray-100 pb-4">Inicio</a>
+			<a href="/nosotros" class="hover:text-[#f39200] transition-colors border-b border-gray-100 pb-4">Nosotros</a>
+
+			<div class="flex flex-col gap-4 border-b border-gray-100 pb-4">
+				<span class="text-[#201C4E]">Servicios</span>
+				<div class="flex flex-col gap-4 pl-4 font-semibold text-base">
+					<a href="/servicios/diseno-web" class="hover:text-[#f39200] transition-colors">Diseño Web &amp; E-Commerce</a>
+					<a href="/servicios/marketing-audiovisual" class="hover:text-[#f39200] transition-colors">Marketing Audiovisual</a>
+					<a href="/#servicios" class="hover:text-[#f39200] transition-colors">Estrategia Digital</a>
+				</div>
+			</div>
+
+			<a href="/proyectos" class="hover:text-[#f39200] transition-colors border-b border-gray-100 pb-4">Proyectos</a>
+			<a href="/blog" class="hover:text-[#f39200] transition-colors border-b border-gray-100 pb-4">Blog</a>
+			<a href="/contacto" class="hover:text-[#f39200] transition-colors border-b border-gray-100 pb-4">Contacto</a>
+
+			<a href="/#contacto" class="mt-4 bg-[#f39200] text-white text-center py-3 rounded-full hover:bg-[#e58100] transition-colors shadow-md">Hablemos</a>
+		</div>
+	</div>
+</nav>
+
+<script is:inline>
+	document.addEventListener('DOMContentLoaded', () => {
+		const btn = document.querySelector('.mobile-menu-btn');
+		const menu = document.querySelector('.mobile-menu');
+		const navbar = document.querySelector('.navbar');
+		const iconOpen = btn?.querySelector('.menu-icon-open');
+		const iconClose = btn?.querySelector('.menu-icon-close');
+
+		const setIcons = (open: boolean) => {
+			if (!iconOpen || !iconClose) return;
+			iconOpen.style.display = open ? 'none' : 'block';
+			iconClose.style.display = open ? 'block' : 'none';
+			iconOpen.classList.toggle('hidden', open);
+			iconClose.classList.toggle('hidden', !open);
+		};
+
+		if (btn && menu) {
+			btn.addEventListener('click', () => {
+				const isHidden = menu.style.display === 'none';
+				menu.style.display = isHidden ? 'flex' : 'none';
+				menu.classList.toggle('hidden', !isHidden);
+				document.body.style.overflow = isHidden ? 'hidden' : '';
+				if (navbar) navbar.style.background = isHidden ? '#ffffff' : '';
+				setIcons(isHidden);
+
+				if (isHidden) {
+					menu.querySelectorAll('a').forEach((link) => {
+						link.addEventListener('click', () => {
+							menu.style.display = 'none';
+							menu.classList.add('hidden');
+							document.body.style.overflow = '';
+							if (navbar) navbar.style.background = '';
+							setIcons(false);
+						});
+					});
+				}
+			});
+		}
+
+		// Navbar scroll effect (only for transparent variant)
+		if (navbar && !navbar.classList.contains('scrolled')) {
+			const onScroll = () => {
+				navbar.classList.toggle('scrolled', window.scrollY > 50);
+			};
+			window.addEventListener('scroll', onScroll, { passive: true });
+			onScroll();
+		}
+	});
+</script>
+
+<style>
+	.navbar {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		z-index: 100;
+		background: transparent;
+		padding: 1.5rem 0;
+		transition: background 0.3s ease, padding 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
+	}
+	.navbar.scrolled {
+		background: rgba(255, 255, 255, 0.95);
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+		padding: 1rem 0;
+	}
+	.nav-container {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+	.logo {
+		display: flex;
+		align-items: center;
+	}
+	.brand-logo-img {
+		height: 64px;
+		width: auto;
+		display: block;
+		object-fit: contain;
+	}
+	.btn-primary {
+		background: var(--primary);
+		color: white;
+		padding: 0.75rem 1.5rem;
+		border-radius: 100px;
+		font-weight: 600;
+		font-size: 0.95rem;
+		transition: var(--transition);
+		box-shadow: 0 4px 14px rgba(243, 146, 0, 0.25);
+	}
+	.btn-primary:hover {
+		background: var(--primary-hover);
+		transform: translateY(-2px);
+		box-shadow: 0 6px 20px rgba(243, 146, 0, 0.3);
+	}
+</style>

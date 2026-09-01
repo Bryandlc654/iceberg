@@ -1,5 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
 
 export async function getStaticPaths() {
   const posts = [
@@ -66,39 +68,9 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 ---
 
-<Layout title={`${post.title} | Agencia Iceberg Blog`}>
+<Layout title={`${post.title} | Agencia Iceberg Blog`} description={post.title}>
 	<!-- Navbar -->
-	<nav class="navbar scrolled">
-		<div class="container nav-container">
-			<div class="logo">
-				<a href="/">
-					<img src="/images/LOGO.png" alt="Agencia Iceberg Logo" class="brand-logo-img" />
-				</a>
-			</div>
-			<!-- Desktop Menu -->
-			<div class="hidden lg:flex items-center gap-8 font-bold text-[#201C4E]">
-				<a href="/" class="hover:text-[#f39200] transition-colors">Inicio</a>
-				<a href="/nosotros" class="hover:text-[#f39200] transition-colors">Nosotros</a>
-								<!-- Servicios Dropdown -->
-				<div class="relative group">
-					<a href="/#servicios" class="hover:text-[#f39200] transition-colors flex items-center gap-1 py-4">
-						Servicios
-						<svg class="w-4 h-4 transform group-hover:rotate-180 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
-					</a>
-					<div class="absolute top-12 left-0 w-56 bg-white rounded-2xl shadow-[0_20px_40px_-15px_rgba(32,28,78,0.1)] border border-[#201C4E]/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 translate-y-2 group-hover:translate-y-0 flex flex-col py-2 z-50">
-						<a href="/servicios/diseno-web" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Diseño Web & E-Commerce</a>
-						<a href="/servicios/marketing-audiovisual" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Marketing Audiovisual</a>
-						<a href="/#servicios" class="px-6 py-2.5 hover:bg-[#f39200]/5 hover:text-[#f39200] transition-colors text-sm font-bold text-[#201C4E]">Estrategia Digital</a>
-					</div>
-				</div>
-				<a href="/proyectos" class="hover:text-[#f39200] transition-colors">Proyectos</a>
-				<a href="/blog" class="text-[#f39200] transition-colors">Blog</a>
-			</div>
-			<div class="nav-actions">
-								<a href="/#contacto" class="btn-primary">Hablemos</a>
-			</div>
-		</div>
-	</nav>
+	<Navbar active="blog" />
 
 	<main class="pt-32 lg:pt-40 pb-24 bg-[#f8fafc] min-h-screen">
 		<article class="container mx-auto px-6 lg:px-12 max-w-4xl">
@@ -106,7 +78,6 @@ const { post } = Astro.props;
 			<!-- Breadcrumbs -->
 			<div class="flex items-center gap-2 text-sm font-bold text-[#201C4E]/50 mb-8 uppercase tracking-wider">
 				<a href="/blog" class="hover:text-[#f39200] transition-colors">Blog</a>
-				<a href="/contacto" class="hover:text-[#f39200] transition-colors">Contacto</a>
 				<span>/</span>
 				<span class="text-[#f39200]">{post.category}</span>
 			</div>
@@ -172,15 +143,7 @@ const { post } = Astro.props;
 			</div>
 		</section>
 	</main>
+<Footer />
 </Layout>
 
-<style>
-	.navbar { position: fixed; top: 0; left: 0; width: 100%; z-index: 100; transition: all 0.3s ease; }
-	.navbar.scrolled { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.05); padding: 1rem 0; }
-	.nav-container { display: flex; justify-content: space-between; align-items: center; }
-	.logo { display: flex; align-items: center; }
-	.brand-logo-img { height: 75px; width: auto; }
-	.nav-actions { display: flex; gap: 1rem; align-items: center; }
-	.btn-primary { background: var(--primary); color: white; padding: 0.75rem 1.5rem; border-radius: 100px; font-weight: 600; font-size: 0.95rem; box-shadow: 0 4px 14px rgba(243, 146, 0, 0.25); }
-	.btn-outline { border: 1.5px solid rgba(32, 28, 78, 0.15); color: var(--text-main); padding: 0.75rem 1.5rem; border-radius: 100px; font-weight: 600; font-size: 0.95rem; }
-</style>
+
